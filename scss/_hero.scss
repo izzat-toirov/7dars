@@ -1,0 +1,28 @@
+.hero{
+    display: flex;
+    height: 500px;
+    width: 100%;
+    color: white;
+    background: url("../assets/IMAGE.png") no-repeat center/cover;
+    &__item{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        h3{
+            font-size: 50px;
+            margin-top: 103px;
+            margin-bottom: 20px;
+        }
+        p{
+            margin-bottom: 31px;
+            font-size: 17px;
+            color: #FFFFFFA1;
+        }
+        button{
+            width: 167px;
+            height: 44px;
+            background: #DD783F;
+            color: white;
+        }
+    }
+}

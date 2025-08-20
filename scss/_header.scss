@@ -1,0 +1,41 @@
+
+.header{
+    position: absolute;
+    width: 100%;
+    color: white;
+}
+.navbar{
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &__logo{
+        font-size: 26px;
+    }
+    &__lists{
+        display: flex;
+        gap: 30px;
+        text-transform: uppercase;
+        margin: 17px;
+        a:hover{
+            color:red;
+        }
+    }
+    &__options{
+        display: none;
+    }
+}
+
+@media (max-width:600px) {
+        .navbar__options{
+            display: flex;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            border-top: 1px solid #ddd;
+            padding: 14px;
+            justify-content: space-evenly;
+        }
+}

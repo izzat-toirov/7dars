@@ -1,0 +1,30 @@
+.mostRecent{
+    width: 100%;
+    &-wrapper{
+        display: grid;
+        gap: 24px;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    &-card{
+        border: 1px solid #FFFFFF;
+        width: 296px;
+        height: 291px;
+        box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.09);
+
+        &__body{
+            display: grid;
+            gap: 13px;
+            padding: 10px;
+            h3{
+                font-weight: 500;
+                color: #101315;
+            }
+            p{
+                width: 255px;
+                font-size: 13px;
+            }
+        }
+    }
+}
+
+  
